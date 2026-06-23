@@ -58,5 +58,7 @@
         <permission name="com.google.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
         <permission name="android.permission.INTERACT_ACROSS_USERS" />
         <permission name="android.permission.NETWORK_SCAN" />
+        <permission name="android.permission.PROVIDE_DEFAULT_ENABLED_CREDENTIAL_SERVICE"/>
+        <permission name="android.permission.PROVIDE_REMOTE_CREDENTIALS"/>
     </privapp-permissions>
 </permissions>
