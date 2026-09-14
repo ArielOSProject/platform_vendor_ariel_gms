@@ -60,5 +60,6 @@
         <permission name="android.permission.NETWORK_SCAN" />
         <permission name="android.permission.PROVIDE_DEFAULT_ENABLED_CREDENTIAL_SERVICE"/>
         <permission name="android.permission.PROVIDE_REMOTE_CREDENTIALS"/>
+        <permission name="android.permission.DUMP"/>
     </privapp-permissions>
 </permissions>
